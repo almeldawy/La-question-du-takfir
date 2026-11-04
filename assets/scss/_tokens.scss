@@ -1,0 +1,21 @@
+// Couleurs (thèmes clair et sombre) et familles de polices
+/* Layout: liseuse — sommaire en tiroir à gauche, colonne de lecture centrée ~66ch, barre d'outils collante en haut avec la progression. */
+:root{
+  --paper:#f6f7f5; --page:#ffffff; --ink:#1b2129; --muted:#5d6670; --rule:#dfe3e2;
+  --accent:#23575e; --accent-soft:#e4eeee; --quran:#eef4ef; --quran-edge:#5f8a6b;
+  --hadith:#f3f1ea; --hadith-edge:#9a8455; --mark:#b4502f;
+  --f-body:"Literata", Georgia, "Times New Roman", serif;
+  --f-label:"Spectral SC", "Literata", Georgia, serif;
+  --f-quran:"AmiriQuranEmb","Amiri Quran", "Amiri", "Scheherazade New", "Traditional Arabic", serif;
+  --f-ar:"AmiriEmb","Amiri", "Scheherazade New", "Traditional Arabic", serif;
+  --f-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs: 1.08rem;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#121619; --page:#181d21; --ink:#e3e6e4; --muted:#9aa4a8; --rule:#2c3438;
+  --accent:#7fb9bf; --accent-soft:#1f2e31; --quran:#17241c; --quran-edge:#7fae8c;
+  --hadith:#241f16; --hadith-edge:#c9ad72; --mark:#e08b6c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#121619; --page:#181d21; --ink:#e3e6e4; --muted:#9aa4a8; --rule:#2c3438;
+  --accent:#7fb9bf; --accent-soft:#1f2e31; --quran:#17241c; --quran-edge:#7fae8c;
+  --hadith:#241f16; --hadith-edge:#c9ad72; --mark:#e08b6c; color-scheme:dark}

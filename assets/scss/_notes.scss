@@ -1,0 +1,15 @@
+// Fenêtre qui affiche le contenu d'une note au clic sur son numéro
+.notepop{position:fixed;z-index:60;width:min(380px,calc(100vw - 24px));max-height:min(50vh,360px);display:flex;flex-direction:column;background:var(--page);color:var(--ink);border:1px solid var(--rule);border-top:3px solid var(--mark);border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.18);font-size:.9rem;line-height:1.55}
+.notepop::before{content:"";position:absolute;top:-9px;left:calc(var(--ax,50%) - 6px);border:6px solid transparent;border-bottom-color:var(--mark)}
+.notepop.up::before{top:auto;bottom:-12px;border-bottom-color:transparent;border-top-color:var(--rule)}
+.np-h{display:flex;justify-content:space-between;align-items:center;padding:8px 12px 4px;font-family:var(--f-label);color:var(--mark);font-size:.9rem;letter-spacing:.04em}
+.np-x{border:0;background:transparent;cursor:pointer;color:var(--muted);font-size:1rem;padding:2px 6px}
+.np-b{padding:0 14px 8px;overflow:auto}
+.np-go{font-family:var(--f-ui);font-size:.78rem;padding:6px 14px 10px;text-decoration:none;color:var(--accent)}
+aside.notes li.flash{background:var(--accent-soft);color:var(--ink);transition:background .3s}
+sup.fn a{cursor:pointer;border-radius:3px}
+sup.fn a[aria-expanded="true"]{background:var(--mark);color:var(--page)}
+
+/* lecture sur PC : colonne plus large */
+@media (min-width:1080px){.page,.nav{max-width:52rem}}
+@media (min-width:1500px){.page,.nav{max-width:56rem}}

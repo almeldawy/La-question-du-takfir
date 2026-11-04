@@ -1,0 +1,22 @@
+// Blocs des versets, des hadiths et des notes
+figure.cite{margin:1.4em 0 1.6em;padding:14px 18px 12px;border-radius:3px;border-left:3px solid var(--quran-edge);background:var(--quran)}
+figure.hadith,figure.arabic{border-left-color:var(--hadith-edge);background:var(--hadith)}
+.lab{font-family:var(--f-ui);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:2px 0 6px}
+blockquote{margin:0}
+blockquote.ar{direction:rtl;text-align:right;font-family:var(--f-ar);font-size:1.5em;line-height:2.15;margin-bottom:12px;color:var(--ink)}
+figure.quran blockquote.ar{font-family:var(--f-quran);font-size:1.55em;line-height:2.3}
+blockquote.fr p{margin:0 0 .5em;text-align:left}
+figcaption{font-family:var(--f-ui);font-size:.82rem;color:var(--muted);margin-top:6px;line-height:1.5}
+figure.quran figcaption{color:var(--quran-edge);font-weight:600}
+sup.fn a{font-family:var(--f-ui);font-size:.68rem;text-decoration:none;padding:0 2px;color:var(--mark)}
+aside.notes{margin-top:2.6em;padding-top:1em;border-top:1px solid var(--rule);font-size:.88rem;line-height:1.55;color:var(--muted)}
+aside.notes h4{font-family:var(--f-label);margin:0 0 .6em;color:var(--ink);font-size:1rem}
+aside.notes ol{padding-left:2.2em;margin:0}aside.notes li{margin-bottom:.45em}
+aside.notes li:target{color:var(--ink);background:var(--accent-soft)}
+.back{text-decoration:none}
+.nav{max-width:44rem;margin:18px auto 0;display:flex;justify-content:space-between;gap:10px;font-family:var(--f-ui);font-size:.9rem}
+.nav button{flex:1;min-width:0;text-align:left;padding:10px 14px;border:1px solid var(--rule);background:var(--page);border-radius:4px;cursor:pointer}
+.nav button.nx{text-align:right}
+.nav button small{display:block;color:var(--muted);font-size:.75rem}
+.nav button span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav button:disabled{visibility:hidden}

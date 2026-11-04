@@ -1,0 +1,13 @@
+// Barre d'outils collante et barre de progression
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--page);border-bottom:1px solid var(--rule);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.bar-in{display:flex;align-items:center;gap:8px;min-height:52px;font-family:var(--f-ui);font-size:.9rem}
+.bar .ttl{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.bar .ttl b{color:var(--ink);font-weight:600}
+.ib{border:1px solid var(--rule);background:transparent;border-radius:8px;min-width:38px;height:36px;padding:0 10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.ib:hover{border-color:var(--accent);color:var(--accent)}
+.ib.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.prog{height:3px;background:var(--rule);margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px)))}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .15s}
+.pct{font-variant-numeric:tabular-nums;color:var(--muted);min-width:3.2em;text-align:right}
+@media (max-width:560px){.hide-s{display:none}}

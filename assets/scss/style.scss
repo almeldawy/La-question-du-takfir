@@ -1,0 +1,13 @@
+// Feuille principale : chaque partiel est importé dans l'ordre de la cascade
+@use 'polices';
+@use 'tokens';
+@use 'base';
+@use 'barre';
+@use 'sommaire';
+@use 'page';
+@use 'citations';
+@use 'couverture';
+@use 'sommaire-deroulant';
+@use 'finitions';
+@use 'navigation';
+@use 'notes';

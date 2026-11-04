@@ -1,0 +1,19 @@
+La question du takfîr – site de lecture
+=========================================
+
+Ouvrir index.html dans un navigateur.
+
+Structure
+- index.html ............... couverture et sommaire
+- 01-...html à 17-...html .. un fichier par chapitre (texte, versets, hadiths, notes)
+- assets/css/style.css ..... feuille de style compilée (celle que chargent les pages)
+- assets/scss/ ............. sources SCSS : style.scss importe les partiels dans l'ordre
+- assets/js/sommaire.js .... liste des chapitres et sommaire détaillé
+- assets/js/app.js ......... sommaire latéral, marque-pages, progression, thème, taille du texte
+- assets/fonts/ ............ polices arabes (Amiri Quran, Amiri)
+
+Modifier le style : éditer les fichiers de assets/scss/ puis recompiler, par exemple
+    npx sass assets/scss/style.scss assets/css/style.css
+
+Les marque-pages, la position de lecture et les réglages sont enregistrés dans le
+navigateur (stockage local) ; ils restent propres à chaque appareil.

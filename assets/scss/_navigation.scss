@@ -1,0 +1,8 @@
+// Liens Précédent / Suivant (version multi-pages)
+.nav a{flex:1;min-width:0;text-align:left;padding:10px 14px;border:1px solid var(--rule);background:var(--page);border-radius:2px;text-decoration:none;color:var(--ink)}
+.nav a.nx{text-align:right}
+.nav a small{display:block;color:var(--muted);font-size:.75rem}
+.nav a span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav a:hover{border-color:var(--accent)}
+.nav .void{flex:1}
+.cta a.btn{padding:11px 18px;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:var(--page);font-weight:600;text-decoration:none}

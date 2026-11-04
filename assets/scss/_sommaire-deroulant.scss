@@ -1,0 +1,19 @@
+// Sommaire déroulant fixé à gauche sur grand écran
+/* sommaire déroulant à gauche */
+.grp .gh{display:flex;align-items:flex-start;gap:2px;margin-top:8px}
+.grp .gh a{flex:1;margin-top:0}
+.car{border:0;background:transparent;color:var(--accent);cursor:pointer;width:26px;height:30px;flex:none;font-size:.85rem;transition:transform .15s;border-radius:4px}
+.car:hover{background:var(--accent-soft)}
+.grp.open .car{transform:rotate(90deg)}
+.grp .kids{display:none;border-left:1px solid var(--rule);margin-left:12px}
+.grp.open .kids{display:block}
+.dl .l1.solo{margin-left:28px}
+.dl .l2{padding-left:12px}.dl .l3{padding-left:24px}.dl .l4{padding-left:36px}.dl .l5{padding-left:48px}
+@media (min-width:1080px){
+  .drawer{transform:none;width:330px;z-index:25;box-shadow:none}
+  #btn-close{display:none}
+  .shade{display:none!important}
+  body:not(.side-off) .bar, body:not(.side-off) main{margin-left:330px}
+  body.side-off .drawer{transform:translateX(-102%)}
+  .bar,main{transition:margin-left .2s}
+}
