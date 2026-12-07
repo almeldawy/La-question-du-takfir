@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.takfir",
+  "appName": "Le takfîr",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
