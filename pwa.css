@@ -1,0 +1,7 @@
+/* Installation et lecture hors ligne */
+.pwa-box{text-align:center;margin:1.2rem auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.5}
+.pwa-install{min-height:44px;padding:10px 20px;border-radius:999px;border:2px solid var(--accent);background:transparent;color:var(--accent);font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}
+.pwa-install:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.pwa-box .pwa-status{text-align:center;text-indent:0;margin:.7rem 0 0;color:var(--accent);font-weight:600}
+.pwa-help{max-width:30rem;margin:.8rem auto 0;padding:.8rem 1rem;border:1px solid var(--accent);border-radius:12px;text-align:left}
+.pwa-install[hidden],.pwa-box .pwa-status[hidden],.pwa-help[hidden]{display:none}
